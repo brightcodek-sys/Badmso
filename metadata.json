@@ -1,0 +1,6 @@
+{
+  "name": "PitchPad BT",
+  "description": "Bluetooth landscape game controller for local football play with HID, RFCOMM, loopback testing, and 6-byte binary packet encoding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

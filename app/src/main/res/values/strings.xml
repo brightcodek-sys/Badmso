@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">PitchPad BT</string>
+
+    <!-- Status labels -->
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_scanning">Scanning</string>
+    <string name="status_connecting">Connecting</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_unsupported">Unsupported</string>
+
+    <!-- Player slots -->
+    <string name="slot_p1">P1</string>
+    <string name="slot_p2">P2</string>
+
+    <!-- Football action buttons -->
+    <string name="btn_pass">Pass</string>
+    <string name="btn_shoot_cross">Shoot / Cross</string>
+    <string name="btn_through_ball">Through</string>
+    <string name="btn_sprint">Sprint</string>
+    <string name="btn_switch_player">Switch</string>
+    <string name="btn_skill">Skill</string>
+
+    <!-- Navigation & chrome -->
+    <string name="cd_open_diagnostics">Open Diagnostics</string>
+    <string name="cd_back_to_controller">Back to Controller</string>
+    <string name="cd_toggle_haptics">Toggle haptic feedback</string>
+    <string name="cd_preset_selector">Select Football League 2027 preset</string>
+    <string name="cd_virtual_thumbstick">Virtual analog movement thumbstick</string>
+    <string name="label_diagnostics">Diagnostics</string>
+    <string name="label_controller">Controller</string>
+    <string name="label_loopback_active">LOOPBACK</string>
+    <string name="label_haptics">Haptics</string>
+
+    <!-- Diagnostics -->
+    <string name="diag_packet_rate">Packet Rate</string>
+    <string name="diag_last_frame">Last 6-Byte Frame</string>
+    <string name="diag_tx_log">Recent TX Frames</string>
+    <string name="diag_transport">Transport Layer</string>
+    <string name="diag_paired_devices">Paired Devices</string>
+    <string name="diag_loopback_mode">Local Loopback Test Mode</string>
+    <string name="diag_loopback_desc">Verify stick, buttons, Hz rate, and 6-byte encoding without BT hardware.</string>
+    <string name="diag_refresh_devices">Refresh</string>
+    <string name="diag_open_bt_settings">BT Settings</string>
+    <string name="diag_no_paired_devices">No paired Bluetooth devices found. Pair a receiver or host in Android Bluetooth Settings, or enable Loopback mode to test locally.</string>
+    <string name="diag_connect">Connect</string>
+    <string name="diag_disconnect">Disconnect</string>
+    <string name="diag_listen_server">Listen (Server)</string>
+    <string name="diag_deadzone">Stick Deadzone</string>
+    <string name="diag_tx_rate">Target TX Rate</string>
+    <string name="diag_preset_title">FL27 Control Preset</string>
+
+    <!-- Transport names -->
+    <string name="transport_hid">HID Device</string>
+    <string name="transport_rfcomm">RFCOMM Bridge</string>
+    <string name="transport_loopback">Loopback</string>
+
+    <!-- Permission dialogs -->
+    <string name="perm_dialog_title">Bluetooth Permissions Needed</string>
+    <string name="perm_dialog_body">PitchPad BT needs nearby device permissions on Android 12+ to discover paired receivers, register as a Bluetooth HID game controller, and connect over RFCOMM. You can still use Local Loopback Test Mode without Bluetooth.</string>
+    <string name="perm_dialog_allow">Grant Permissions</string>
+    <string name="perm_dialog_later">Use Loopback Instead</string>
+    <string name="perm_denied_title">Bluetooth Access Denied</string>
+    <string name="perm_denied_body">Bluetooth permissions were denied. Enable Nearby Devices in App Settings to pair with a football game host, or keep testing inputs in Loopback mode.</string>
+    <string name="perm_open_settings">Open Settings</string>
+    <string name="perm_retry">Try Again</string>
+    <string name="perm_banner_action">Enable BT</string>
+</resources>
